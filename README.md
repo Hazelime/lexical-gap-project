@@ -21,6 +21,7 @@ The reproduce all the results in the report, you need to do one NON-GAP and one 
 2. Concept -- An English description of the concept.
 3. Swedish -- A Swedish word for the concept (or many, separated by ;), or GAP if there is none.
 4. English -- An English word for the concept (or many, separated by ;), or GAP if there is none.
+
 The sheet name is "KinDiv changes", and the rows are color-coded:
 1. Green means a 1-to-1 mapping.
 2. Yellow means at least one 1-to-many mapping in at least one direction (such mappings are excluded from the pipeline).
