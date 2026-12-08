@@ -17,7 +17,7 @@ The reproduce all the results in the report, you need to do one NON-GAP and one 
 
 ## Dataset description
 **Clean_KinDiv.xlsx** contains four columns:
-1. Subdomain -- The subdomain for concept (cousins, grandchildren, grandparents, nephews and nieces, siblings, uncles and aunts, kins (extended), or marriage-related kins).
+1. Subdomain -- The subdomain for the concept (cousins, grandchildren, grandparents, nephews and nieces, siblings, uncles and aunts, kins (extended), or marriage-related kins).
 2. Concept -- An English description of the concept.
 3. Swedish -- A Swedish word for the concept (or many, separated by ;), or GAP if there is none.
 4. English -- An English word for the concept (or many, separated by ;), or GAP if there is none.
