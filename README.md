@@ -9,6 +9,7 @@ I recommend reading/using the scripts in this order:
 4. **Pipeline.py** -- Runs the unsupervised evaluation. Across all five embedding types and num_iters random train/test splits, finds the nearest foreign-language neighbor for each gap and test non-gap word in the joint embedding space using cosine similarity and CSLS (a version of cosine similarity), and measures how dissimilar the CSLS distributions of the two groups of words are by ROC AUC. These results are saved in the folder **./results**. 
 5. **Analysis.py** -- Runs the supervised evaluation (via **logistic_regression_functions.py**) and produces various tables and figures that summarize and visualize the results. The figures are saved in the folder **./analysis/plots**; the other results are printed in stdout.
 6. **Logistic_regression_functions.py** -- Runs Leave-One-Out Cross-Validation (LOOCV) on logistic-regression models that predict the probability of a word being a gap word by its median AUCs in the trial runs for each of the five embedding types in **pipeline.py**, and then measures how consistently the classifiers assigned higher gap probabilities to gap words than non-gap words by ROC AUC.
+
 NOTE THAT **PIPELINE.PY** ONLY RUNS IN ONE LANGUAGE DIRECTION AT A TIME; YOU NEED TO MANUALLY CHANGE THE SETTINGS IN **CONFIG.PY** TO GET RESULTS FOR BOTH LANGUAGE DIRECTIONS.
 
 ## References
