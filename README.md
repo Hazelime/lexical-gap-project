@@ -13,7 +13,7 @@ I recommend reading/using the scripts in this order:
 NOTE THAT **PIPELINE.PY** ONLY RUNS IN ONE LANGUAGE DIRECTION AT A TIME; YOU NEED TO MANUALLY CHANGE THE SETTINGS IN **CONFIG.PY** TO GET RESULTS FOR BOTH LANGUAGE DIRECTIONS.
 
 ## Reproducing the report
-To reproduce all the results in the report, you need to do one NON-GAP and one FULL-VOCAB run in each language direction by manually changing **config.py** and running **pipeline.py**, then run **analysis.py** for either NON-GAP or FULL-VOCAB (again after manually changing the settings in **config.py**).
+To reproduce all the results in the report, you need to do one NON-GAP and one FULL-VOCAB run in each language direction by manually changing **config.py** and running **pipeline.py**, then run **analysis.py** for both NON-GAP or FULL-VOCAB (again after manually changing the settings in **config.py**).
 
 ## Dataset description
 **Clean_KinDiv.xlsx** contains four columns:
