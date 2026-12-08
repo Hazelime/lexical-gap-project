@@ -13,19 +13,19 @@ I recommend reading/using the scripts in this order:
 NOTE THAT **PIPELINE.PY** ONLY RUNS IN ONE LANGUAGE DIRECTION AT A TIME; YOU NEED TO MANUALLY CHANGE THE SETTINGS IN **CONFIG.PY** TO GET RESULTS FOR BOTH LANGUAGE DIRECTIONS.
 
 ## Reproducing the report
-The reproduce all the results in the report, you need to do one NON-GAP and one FULL-VOCAB run in each language direction by manually changing **config.py** and running **pipeline.py**, then run **analysis.py** for either NON-GAP or FULL-VOCAB (again after manually changing the settings in **config.py**).
+To reproduce all the results in the report, you need to do one NON-GAP and one FULL-VOCAB run in each language direction by manually changing **config.py** and running **pipeline.py**, then run **analysis.py** for either NON-GAP or FULL-VOCAB (again after manually changing the settings in **config.py**).
 
 ## Dataset description
 **Clean_KinDiv.xlsx** contains four columns:
-1. Subdomain -- The subdomain for the concept (cousins, grandchildren, grandparents, nephews and nieces, siblings, uncles and aunts, kins (extended), or marriage-related kins).
-2. Concept -- An English description of the concept.
-3. Swedish -- A Swedish word for the concept (or many, separated by ;), or GAP if there is none.
-4. English -- An English word for the concept (or many, separated by ;), or GAP if there is none.
+1. **Subdomain** -- The subdomain for the concept (cousins, grandchildren, grandparents, nephews and nieces, siblings, uncles and aunts, kins (extended), or marriage-related kins).
+2. **Concept** -- An English description of the concept.
+3. **Swedish** -- A Swedish word for the concept (or many, separated by ;), or GAP if there is none.
+4. **English** -- An English word for the concept (or many, separated by ;), or GAP if there is none.
 
 The sheet name is "KinDiv changes", and the rows are color-coded:
-1. Green means a 1-to-1 mapping.
-2. Yellow means at least one 1-to-many mapping in at least one direction (such mappings are excluded from the pipeline).
-3. Blue means at least one 1-to-GAP mapping.
+1. **Green** means a 1-to-1 mapping.
+2. **Yellow** means at least one 1-to-many mapping in at least one direction (such mappings are excluded from the pipeline).
+3. **Blue** means at least one 1-to-GAP mapping.
 
 ## Package requirements
 torch, sentence-transformers, scikit-learn, pandas, numpy, scipy, matplotlib, seaborn.
