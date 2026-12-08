@@ -86,20 +86,12 @@ df_tbl = DF_PIPE[DF_PIPE.eval_type == 'train'].copy()
 df_tbl['precision@1 CS'] = df_tbl['actual_translation_rank_cs'] == 1
 df_tbl['precision@1 CSLS'] = df_tbl['actual_translation_rank_csls'] == 1
 print(df_tbl.groupby(['language'])[['precision@1 CS', 'precision@1 CSLS']].mean())
-#           precision@1 CS  precision@1 CSLS
-# language                                  
-# english         0.621574          0.615741
-# swedish         0.579141          0.628984
 
 # Test word overall p@1 across all embedding spaces, compare CSLS to CS
 df_tbl = DF_PIPE[DF_PIPE.eval_type == 'test'].copy()
 df_tbl['precision@1 CS'] = df_tbl['actual_translation_rank_cs'] == 1
 df_tbl['precision@1 CSLS'] = df_tbl['actual_translation_rank_csls'] == 1
 print(df_tbl.groupby(['language'])[['precision@1 CS', 'precision@1 CSLS']].mean())
-#           precision@1 CS  precision@1 CSLS
-# language                                  
-# english         0.609643          0.603214
-# swedish         0.551111          0.594444
 
 
 # Figure 2: Distribution of AUCs across all embedding spaces and seeds for each source language
@@ -149,10 +141,7 @@ plt.savefig(f"./analysis/plots/fig2_auc_distribution{suffix}.png")
 print("\nPercent of trials with > .5 AUC, per language")
 DF_AUC["above_50"] = DF_AUC.auc > .5
 print(DF_AUC.groupby("language").above_50.agg(["mean", "count"]))
-#            mean  count
-# language              
-# english   0.960    400
-# swedish   0.945    400
+
 
 # Spearman correlation coefficient between Swedish and English experiment configuration AUCs.
 # AUC per experiment configuration calculated as median AUC over 100 random seeds. 
@@ -161,8 +150,6 @@ df_corr = DF_AUC.groupby(["language", "model_name", "vector_type"], as_index = F
 df_corr = df_corr.pivot(index = ["model_name", "vector_type"], columns = ["language"], values = ['auc']).reset_index()
 result = spearmanr(df_corr[("auc", "swedish")], df_corr[("auc", "english")])
 print(f"Spearman's ρ = {result.statistic:.2f}, p = {result.pvalue:.3f}")
-# Spearman's ρ = 0.20, p = 0.800 (However, I only have four paired embedding 
-# representation x language direction observations, so this is not particularly interesting.
 
 
 # Table 2: # Distribution of number of test words by number of trials (random seeds,

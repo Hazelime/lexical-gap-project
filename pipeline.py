@@ -231,7 +231,7 @@ if __name__ == "__main__":
 
     The experiment explores a combination of configurations:
     1. Random seed train-test split, n = 100
-    2. Model family + vector type (sentence-bert-swedish-cased sent_vector, ...), n = 4
+    2. Model family + vector type (sentence-bert-swedish-cased sent_vector, ...), n = 5
     3. CSLS based neighborhood metrics (similarity)
 
     Results are stored into single dataframe and saved.
@@ -301,7 +301,7 @@ if __name__ == "__main__":
             # Create seed specific train/test split
             # Unique shuffle for source words
             shuffled_src_words = np.random.RandomState(seed).permutation(unique_src_words)
-             # N source words to include in train set (floor if decimal)
+            # N source words to include in train set (floor if decimal)
             n_train = int(len(unique_src_words) * CONFIG["pct_train"])
             # Grab first N shuffled source words for train set
             train_words = set(shuffled_src_words[:n_train])
