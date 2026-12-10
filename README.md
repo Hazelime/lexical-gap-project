@@ -31,7 +31,7 @@ The sheet name is "KinDiv changes", and the rows are color-coded:
 torch, sentence-transformers, scikit-learn, pandas, numpy, scipy, matplotlib, seaborn.
 
 ## References
-Yoonwon Jung, Aaron S. Cohen, and Ben Bergen. 2026. Discovering lexical gaps using embeddings from multilingual LLMs. In Proceedings of the 30th Conference on Computational Natural Language Learning, pages 641–660, San Diego, California, USA. Association for Computational Linguistics.
+Yoonwon Jung, Aaron S. Cohen, and Benjamin K. Bergen. 2026. Discovering lexical gaps using embeddings from multilingual LLMs. In Proceedings of the 30th Conference on Computational Natural Language Learning, pages 641–660, San Diego, California, USA. Association for Computational Linguistics.
 
 Temuulen Khishigsuren, Gábor Bella, Khuyagbaatar Batsuren, Abed Alhakim Freihat, Nandu Chandran Nair, Amarsanaa Ganbold, Hadi Khalilia, Yamini Chandrashekar, and Fausto Giunchiglia. 2022. Using linguistic typology to enrich multilingual lexicons: the case of lexical gaps in kinship. In Proceedings of the Thirteenth Language Resources and Evaluation Conference, pages 2798–2807, Marseille, France. European Language Resources Association.
 
